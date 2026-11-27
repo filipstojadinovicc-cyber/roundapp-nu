@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://roundapp.nu/sitemap.xml
